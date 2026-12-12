@@ -17,8 +17,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate AstaPS server console
-        run: python3 scripts/gen_console.py dist/astaps-console.svg
+      - name: Generate profile SVGs (dark & light)
+        run: python3 scripts/gen_profile.py dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

@@ -1,17 +1,24 @@
 <div align="center">
 
-<img src="assets/character-card.svg" alt="Asta — An ordinary person. 一个平平无奇的普通人" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MeChen618/MeChen618/output/hero-dark.svg">
+  <img src="https://raw.githubusercontent.com/MeChen618/MeChen618/output/hero-light.svg" alt="Asta — An ordinary person." width="100%">
+</picture>
 
-<a href="https://github.com/MeChen618/AstaPS"><img src="https://img.shields.io/badge/now%20building-AstaPS-f0b35b?style=flat-square&logo=github" alt="Now building AstaPS"></a>
-<a href="https://discord.com/users/1275308844821512223"><img src="https://img.shields.io/badge/Discord-mechen618-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord: mechen618"></a>
+<p>
+  <a href="https://github.com/MeChen618/AstaPS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MeChen618/MeChen618/output/btn-astaps-dark.svg"><img src="https://raw.githubusercontent.com/MeChen618/MeChen618/output/btn-astaps-light.svg" alt="AstaPS" height="34"></picture></a>&nbsp;
+  <a href="https://github.com/MeChen618/AstaPS-Resource"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MeChen618/MeChen618/output/btn-resource-dark.svg"><img src="https://raw.githubusercontent.com/MeChen618/MeChen618/output/btn-resource-light.svg" alt="AstaPS-Resource" height="34"></picture></a>&nbsp;
+  <a href="https://discord.com/users/1275308844821512223"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MeChen618/MeChen618/output/btn-discord-dark.svg"><img src="https://raw.githubusercontent.com/MeChen618/MeChen618/output/btn-discord-light.svg" alt="Discord: mechen618" height="34"></picture></a>
+</p>
 
-<img src="https://raw.githubusercontent.com/MeChen618/MeChen618/output/astaps-console.svg" alt="AstaPS server console: live stars, forks and open issues" width="100%">
-
-<img src="https://skillicons.dev/icons?i=java,gradle,mongodb,git,idea" alt="Java, Gradle, MongoDB, Git, IntelliJ IDEA">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MeChen618/MeChen618/output/bento-dark.svg">
+  <img src="https://raw.githubusercontent.com/MeChen618/MeChen618/output/bento-light.svg" alt="AstaPS live stats, companion resources and engineering stack" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MeChen618/MeChen618/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/MeChen618/MeChen618/output/github-snake.svg" alt="贪吃蛇正在吃我的贡献格子">
+  <img src="https://raw.githubusercontent.com/MeChen618/MeChen618/output/github-snake.svg" alt="Contribution graph">
 </picture>
 
 </div>
