@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="344" viewBox="0 0 860 344" role="img" aria-label="Asta engineering overview and live AstaPS metrics">
+  <defs>
+    <linearGradient id="bar1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/><stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/><stop offset="50%" stop-color="#4f46e5"/><stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="bar4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/><stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="sparkArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.11"/><stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.11"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.11"/><stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.11"/><stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c1"><rect x="0.5" y="0.5" width="543" height="185" rx="14"/></clipPath>
+    <clipPath id="c2"><rect x="560.5" y="0.5" width="299" height="185" rx="14"/></clipPath>
+    <clipPath id="c3"><rect x="0.5" y="202.5" width="543" height="141" rx="14"/></clipPath>
+    <clipPath id="c4"><rect x="560.5" y="202.5" width="299" height="141" rx="14"/></clipPath>
+  </defs>
+
+  <!-- Card 1: Featured Project (AstaPS) -->
+  <g clip-path="url(#c1)">
+    <rect x="0" y="0" width="544" height="186" fill="#fafbff"/>
+    <ellipse cx="470" cy="24" rx="180" ry="110" fill="url(#glow1)"/>
+    <rect x="0" y="0" width="544" height="2.5" fill="url(#bar1)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="543" height="185" rx="14" fill="none" stroke="#d6deee"/>
+
+  <text x="24" y="31" fill="#d97706" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">FEATURED PROJECT</text>
+  <rect x="454" y="16" width="66" height="22" rx="11" fill="#d97706" fill-opacity="0.10" stroke="#d97706" stroke-opacity="0.34"/>
+  <circle cx="468" cy="27" r="3.5" fill="#d97706"/>
+  <text x="479" y="30.5" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11" font-weight="600">Java</text>
+
+  <text x="24" y="65" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="-0.3">AstaPS</text>
+  <rect x="112" y="47" width="54" height="21" rx="6" fill="#0284c7" fill-opacity="0.10" stroke="#0284c7" stroke-opacity="0.34"/>
+  <text x="139" y="61" text-anchor="middle" fill="#0284c7" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11" font-weight="600">7.2.0</text>
+
+  <text x="24" y="91" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12.5">Optimized Grasscutter 7.2.0 server — quest runtime, protocol fidelity &amp; stability.</text>
+
+  <!-- Real 12-week commit sparkline -->
+  <text x="520" y="114" text-anchor="end" fill="#0284c7" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="9.5" font-weight="600" letter-spacing="0.9">12W ACTIVITY</text>
+  <line x1="346" y1="162" x2="520" y2="162" stroke="#e5ebf6" stroke-width="1"/>
+  <polygon points="346.0,162.0 346.0,153.9 361.8,151.2 377.6,139.7 393.5,125.6 409.3,154.1 425.1,157.1 440.9,156.2 456.7,160.0 472.5,159.0 488.4,157.2 504.2,155.0 520.0,157.4 520.0,162.0" fill="url(#sparkArea)"/>
+  <polyline points="346.0,153.9 361.8,151.2 377.6,139.7 393.5,125.6 409.3,154.1 425.1,157.1 440.9,156.2 456.7,160.0 472.5,159.0 488.4,157.2 504.2,155.0 520.0,157.4" fill="none" stroke="url(#sparkStroke)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="520.0" cy="157.4" r="3.5" fill="#7c3aed" stroke="#0f172a" stroke-width="1"/>
+
+<g transform="translate(24,149.5) scale(0.76)" fill="#d97706"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></g>
+  <text x="40" y="160" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="14.5" font-weight="700">162</text>
+  <text x="73.6" y="160" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12">Stars</text>
+<g transform="translate(125.6,149.5) scale(0.76)" fill="#0284c7"><path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></g>
+  <text x="141.6" y="160" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="14.5" font-weight="700">51</text>
+  <text x="166.0" y="160" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12">Forks</text>
+<g transform="translate(218.0,149.5) scale(0.76)" fill="#059669"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></g>
+  <text x="234.0" y="160" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="14.5" font-weight="700">11</text>
+  <text x="258.4" y="160" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12">Open Issues</text>
+
+  <!-- Card 2: Companion Repo (AstaPS-Resource) -->
+  <g clip-path="url(#c2)">
+    <rect x="560" y="0" width="300" height="186" fill="#fafbff"/>
+    <ellipse cx="810" cy="26" rx="150" ry="100" fill="url(#glow2)"/>
+    <rect x="560" y="0" width="300" height="2.5" fill="url(#bar2)"/>
+  </g>
+  <rect x="560.5" y="0.5" width="299" height="185" rx="14" fill="none" stroke="#d6deee"/>
+
+  <text x="584" y="31" fill="#7c3aed" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">RUNTIME DATA</text>
+  <rect x="778" y="16" width="58" height="22" rx="11" fill="#7c3aed" fill-opacity="0.10" stroke="#7c3aed" stroke-opacity="0.34"/>
+  <circle cx="791" cy="27" r="3.5" fill="#7c3aed"/>
+  <text x="802" y="30.5" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11" font-weight="600">Lua</text>
+
+  <text x="584" y="65" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3">AstaPS-Resource</text>
+  <text x="584" y="91" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12.5">7.2.0 ExcelBinOutput, BinOutput</text>
+  <text x="584" y="110" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12.5">&amp; Lua scene scripts.</text>
+
+<g transform="translate(584,149.5) scale(0.76)" fill="#d97706"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></g>
+  <text x="600" y="160" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="14.5" font-weight="700">32</text>
+  <text x="624.4" y="160" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12">Stars</text>
+<g transform="translate(676.4,149.5) scale(0.76)" fill="#db2777"><path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></g>
+  <text x="692.4" y="160" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="14.5" font-weight="700">19</text>
+  <text x="716.8" y="160" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12">Forks</text>
+
+  <!-- Card 3: Core Stack -->
+  <g clip-path="url(#c3)">
+    <rect x="0" y="202" width="544" height="142" fill="#fafbff"/>
+    <ellipse cx="100" cy="330" rx="200" ry="95" fill="url(#glow3)"/>
+    <rect x="0" y="202" width="544" height="2.5" fill="url(#bar3)"/>
+  </g>
+  <rect x="0.5" y="202.5" width="543" height="141" rx="14" fill="none" stroke="#d6deee"/>
+
+  <text x="24" y="232" fill="#0284c7" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">ENGINEERING STACK</text>
+  <text x="520" y="232" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="10.5">Systems &amp; Backends</text>
+  <rect x="24" y="251" width="76" height="29" rx="8" fill="#d97706" fill-opacity="0.10" stroke="#d97706" stroke-opacity="0.34"/>
+  <circle cx="37" cy="265.5" r="3.5" fill="#d97706"/>
+  <text x="47" y="269.5" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">Java</text>
+  <rect x="108" y="251" width="64" height="29" rx="8" fill="#0284c7" fill-opacity="0.10" stroke="#0284c7" stroke-opacity="0.34"/>
+  <circle cx="121" cy="265.5" r="3.5" fill="#0284c7"/>
+  <text x="131" y="269.5" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">Go</text>
+  <rect x="180" y="251" width="76" height="29" rx="8" fill="#ea580c" fill-opacity="0.10" stroke="#ea580c" stroke-opacity="0.34"/>
+  <circle cx="193" cy="265.5" r="3.5" fill="#ea580c"/>
+  <text x="203" y="269.5" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">Rust</text>
+  <rect x="264" y="251" width="90" height="29" rx="8" fill="#2563eb" fill-opacity="0.10" stroke="#2563eb" stroke-opacity="0.34"/>
+  <circle cx="277" cy="265.5" r="3.5" fill="#2563eb"/>
+  <text x="287" y="269.5" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">Python</text>
+  <rect x="362" y="251" width="74" height="29" rx="8" fill="#4f46e5" fill-opacity="0.10" stroke="#4f46e5" stroke-opacity="0.34"/>
+  <circle cx="375" cy="265.5" r="3.5" fill="#4f46e5"/>
+  <text x="385" y="269.5" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">C++</text>
+  <rect x="444" y="251" width="76" height="29" rx="8" fill="#7c3aed" fill-opacity="0.10" stroke="#7c3aed" stroke-opacity="0.34"/>
+  <circle cx="457" cy="265.5" r="3.5" fill="#7c3aed"/>
+  <text x="467" y="269.5" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">Lua</text>
+  <rect x="24" y="290" width="86" height="29" rx="8" fill="#059669" fill-opacity="0.10" stroke="#059669" stroke-opacity="0.34"/>
+  <text x="67.0" y="308.5" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">Protobuf</text>
+  <rect x="118" y="290" width="70" height="29" rx="8" fill="#0284c7" fill-opacity="0.10" stroke="#0284c7" stroke-opacity="0.34"/>
+  <text x="153.0" y="308.5" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">Netty</text>
+  <rect x="196" y="290" width="84" height="29" rx="8" fill="#16a34a" fill-opacity="0.10" stroke="#16a34a" stroke-opacity="0.34"/>
+  <text x="238.0" y="308.5" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">MongoDB</text>
+  <rect x="288" y="290" width="74" height="29" rx="8" fill="#4f46e5" fill-opacity="0.10" stroke="#4f46e5" stroke-opacity="0.34"/>
+  <text x="325.0" y="308.5" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">Gradle</text>
+  <rect x="370" y="290" width="74" height="29" rx="8" fill="#0284c7" fill-opacity="0.10" stroke="#0284c7" stroke-opacity="0.34"/>
+  <text x="407.0" y="308.5" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">Docker</text>
+  <rect x="452" y="290" width="68" height="29" rx="8" fill="#db2777" fill-opacity="0.10" stroke="#db2777" stroke-opacity="0.34"/>
+  <text x="486.0" y="308.5" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="500">Linux</text>
+
+  <!-- Card 4: Profile Overview -->
+  <g clip-path="url(#c4)">
+    <rect x="560" y="202" width="300" height="142" fill="#fafbff"/>
+    <ellipse cx="820" cy="325" rx="160" ry="95" fill="url(#glow4)"/>
+    <rect x="560" y="202" width="300" height="2.5" fill="url(#bar4)"/>
+  </g>
+  <rect x="560.5" y="202.5" width="299" height="141" rx="14" fill="none" stroke="#d6deee"/>
+
+  <text x="584" y="232" fill="#db2777" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">SNAPSHOT</text>
+
+  <text x="584" y="261" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12.5">Public Stars</text>
+  <text x="836" y="261" text-anchor="end" fill="#d97706" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="13.5" font-weight="700">197</text>
+  <line x1="584" y1="272" x2="836" y2="272" stroke="#e5ebf6"/>
+
+  <text x="584" y="292" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12.5">Followers</text>
+  <text x="836" y="292" text-anchor="end" fill="#0284c7" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="13.5" font-weight="700">35</text>
+  <line x1="584" y1="303" x2="836" y2="303" stroke="#e5ebf6"/>
+
+  <text x="584" y="323" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12.5">Updated</text>
+  <text x="836" y="323" text-anchor="end" fill="#4f46e5" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="11.5" font-weight="600">2026-12-12 UTC</text>
+</svg>
