@@ -275,7 +275,7 @@ def render_hero(theme_name):
     <circle cx="15" cy="12.5" r="3.5" fill="{t['green']}">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="27" y="16" fill="{t['text']}" font-family="{MONO}" font-size="11" font-weight="600">Building 7.2.0</text>
+    <text x="27" y="16" fill="{t['text']}" font-family="{MONO}" font-size="11" font-weight="600">Building 7.3.0</text>
   </g>
 
   <text x="36" y="129" fill="{t['text_sub']}" font-family="{SANS}" font-size="14.5">
@@ -461,9 +461,9 @@ def render_bento(stats, now, theme_name):
 
   <text x="24" y="65" fill="{t['text']}" font-family="{SANS}" font-size="22" font-weight="700" letter-spacing="-0.3">AstaPS</text>
   <rect x="112" y="47" width="54" height="21" rx="6" fill="{t['cyan']}" fill-opacity="{t['pill_tint_op']}" stroke="{t['cyan']}" stroke-opacity="{t['pill_border_op']}"/>
-  <text x="139" y="61" text-anchor="middle" fill="{t['cyan']}" font-family="{MONO}" font-size="11" font-weight="600">7.2.0</text>
+  <text x="139" y="61" text-anchor="middle" fill="{t['cyan']}" font-family="{MONO}" font-size="11" font-weight="600">7.3.0</text>
 
-  <text x="24" y="91" fill="{t['text_sub']}" font-family="{SANS}" font-size="12.5">Optimized Grasscutter 7.2.0 server — quest runtime, protocol fidelity &amp; stability.</text>
+  <text x="24" y="91" fill="{t['text_sub']}" font-family="{SANS}" font-size="12.5">Optimized Grasscutter 7.3.0 server — quest runtime, protocol fidelity &amp; stability.</text>
 
   <!-- Real 12-week commit sparkline -->
   <text x="520" y="114" text-anchor="end" fill="{t['cyan']}" font-family="{MONO}" font-size="9.5" font-weight="600" letter-spacing="0.9">12W ACTIVITY</text>
@@ -488,7 +488,7 @@ def render_bento(stats, now, theme_name):
   <text x="802" y="30.5" fill="{t['text']}" font-family="{MONO}" font-size="11" font-weight="600">Lua</text>
 
   <text x="584" y="65" fill="{t['text']}" font-family="{SANS}" font-size="20" font-weight="700" letter-spacing="-0.3">AstaPS-Resource</text>
-  <text x="584" y="91" fill="{t['text_sub']}" font-family="{SANS}" font-size="12.5">7.2.0 ExcelBinOutput, BinOutput</text>
+  <text x="584" y="91" fill="{t['text_sub']}" font-family="{SANS}" font-size="12.5">7.3.0 ExcelBinOutput, BinOutput</text>
   <text x="584" y="110" fill="{t['text_sub']}" font-family="{SANS}" font-size="12.5">&amp; Lua scene scripts.</text>
 
 {res_metrics}
