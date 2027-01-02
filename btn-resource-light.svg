@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="35" viewBox="0 0 208 35" role="img" aria-label="AstaPS-Resource">
+  <rect x="0.5" y="0.5" width="207" height="34" rx="10" fill="#7c3aed" fill-opacity="0.09" stroke="#7c3aed" stroke-opacity="0.38"/>
+  <circle cx="16" cy="17.5" r="3.8" fill="#7c3aed"/>
+  <text x="28" y="21.5" fill="#0f172a" font-family="'JetBrains Mono','SFMono-Regular','Cascadia Code','DejaVu Sans Mono',ui-monospace,monospace" font-size="12" font-weight="600">AstaPS-Resource</text>
+  <text x="194" y="21.5" text-anchor="end" fill="#7c3aed" font-family="-apple-system,BlinkMacSystemFont,'Inter','Segoe UI','PingFang SC','Noto Sans CJK SC','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700">↗</text>
+</svg>
